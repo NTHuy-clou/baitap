@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="24dp"
+    android:background="#F5F5F5">
+
+    <!-- Khoảng cách phía trên (có thể điều chỉnh) -->
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- Ảnh đại diện -->
+    <!-- thay bằng ảnh thật của bạn -->
+
+
+    <!-- Họ tên -->
+
+    <!-- Lớp -->
+    <TextView
+        android:id="@+id/tv_fullname"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:text="Nguyễn Trọng  Huy"
+        android:textColor="#212121"
+        android:textSize="26sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tv_class"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Lớp tt601  - 2025-2026"
+        android:textSize="18sp"
+        android:textColor="#616161"
+        android:layout_marginBottom="4dp" />
+
+    <!-- Email -->
+    <TextView
+        android:id="@+id/tv_email"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="huy.nguyen@example.com"
+        android:textSize="16sp"
+        android:textColor="#424242"
+        android:layout_marginBottom="4dp" />
+
+    <!-- Số điện thoại -->
+    <TextView
+        android:id="@+id/tv_phone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="0987 654 321"
+        android:textSize="16sp"
+        android:textColor="#424242"
+        android:layout_marginBottom="40dp" />
+
+    <!-- Hai nút nằm ngang -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="40dp">
+
+        <Button
+            android:id="@+id/btn_edit"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:text="Chỉnh sửa"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:paddingHorizontal="32dp"
+            android:layout_marginEnd="16dp"
+            android:backgroundTint="#1976D2"
+            style="@style/Widget.MaterialComponents.Button" />
+
+        <Button
+            android:id="@+id/btn_contact"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:text="Liên hệ"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:paddingHorizontal="32dp"
+            android:backgroundTint="#4CAF50"
+            style="@style/Widget.MaterialComponents.Button" />
+
+    </LinearLayout>
+
+    <!-- Đẩy nội dung lên trên một chút nếu màn hình quá cao -->
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="2" />
+
+    <ImageView
+        android:id="@+id/img_avatar"
+        android:layout_width="140dp"
+        android:layout_height="140dp"
+        android:layout_marginBottom="28dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/ic_person_placeholder"
+
+</LinearLayout>
